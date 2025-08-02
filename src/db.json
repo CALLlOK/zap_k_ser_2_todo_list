@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Второй урок",
+      "completed": true
+    },
+    {
+      "title": "Первый урок",
+      "completed": false,
+      "id": 2
+    },
+    {
+      "title": "Новое дело",
+      "completed": false,
+      "id": 3
+    }
+  ]
+}
